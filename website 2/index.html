@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Congratulations Gokula Krishnan | Promoted to IT Manager | Karpagam Hospital</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Particle Canvas for Bokeh and Sparkles -->
+    <canvas id="bokeh-canvas"></canvas>
+    <canvas id="confetti-canvas"></canvas>
+
+    <!-- Top Luxury Welcome Banner -->
+    <div class="top-banner">
+        <div class="banner-content">
+            <span class="sparkle-icon">🌟</span>
+            <span class="banner-text">Celebrating Excellence and Leadership</span>
+            <span class="sparkle-icon">🌟</span>
+        </div>
+    </div>
+
+    <!-- Main Container -->
+    <div class="main-container">
+        <!-- Header / Logo Area -->
+        <header class="header animate-fade-in">
+            <div class="logo-container">
+                <div class="logo-icon">
+                    <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="20" cy="20" r="18" stroke="url(#logo-grad)" stroke-width="2.5" fill="rgba(11, 19, 43, 0.6)"/>
+                        <path d="M20 10V30M10 20H30" stroke="url(#logo-gold-grad)" stroke-width="4.5" stroke-linecap="round"/>
+                        <defs>
+                            <linearGradient id="logo-grad" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+                                <stop offset="0%" stop-color="#0066FF"/>
+                                <stop offset="100%" stop-color="#00F2FE"/>
+                            </linearGradient>
+                            <linearGradient id="logo-gold-grad" x1="10" y1="20" x2="30" y2="20" gradientUnits="userSpaceOnUse">
+                                <stop offset="0%" stop-color="#FFD700"/>
+                                <stop offset="100%" stop-color="#FFA500"/>
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                </div>
+                <div class="logo-text">
+                    <span class="brand-karpagam">KARPAGAM</span>
+                    <span class="brand-hospital">HOSPITAL</span>
+                </div>
+            </div>
+            <div class="header-badge">
+                <span class="badge-dot"></span> Official Announcement
+            </div>
+        </header>
+
+        <!-- Hero Section -->
+        <main class="hero-section">
+            <!-- Glass Card Main Wrapper -->
+            <div class="glass-card animate-reveal">
+                <!-- Golden ribbons decorations -->
+                <div class="ribbon ribbon-left"></div>
+                <div class="ribbon ribbon-right"></div>
+                
+                <!-- Sparkle Decors -->
+                <div class="decor-sparkle decor-1"><i class="fa-solid fa-sparkles"></i></div>
+                <div class="decor-sparkle decor-2"><i class="fa-solid fa-star"></i></div>
+                <div class="decor-sparkle decor-3"><i class="fa-solid fa-star"></i></div>
+
+                <!-- Hospital Name Above -->
+                <h1 class="main-headline text-gradient-gold" style="font-size: 2.8rem; margin-bottom: 20px; letter-spacing: 0.1em;">
+                    KARPAGAM HOSPITAL
+                </h1>
+
+                <!-- Portrait Glass Circle Container -->
+                <div class="portrait-outer-wrapper" style="margin-bottom: 20px;">
+                    <!-- Light beams / rays behind photo -->
+                    <div class="light-rays"></div>
+                    <div class="spotlight-effect"></div>
+                    <div class="glow-ring"></div>
+                    
+                    <div class="portrait-container">
+                        <div class="portrait-glass-ring">
+                            <div class="portrait-inner">
+                                <img src="1234.jpeg" alt="Gokula Krishnan - IT Manager" id="profile-img">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Floating Congratulation Badge -->
+                    <div class="floating-badge badge-top-right animate-float-slow">
+                        <div class="badge-icon"><i class="fa-solid fa-award"></i></div>
+                        <div class="badge-label">Excellence</div>
+                    </div>
+                    <div class="floating-badge badge-bottom-left animate-float-delayed">
+                        <div class="badge-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                        <div class="badge-label">IT Leader</div>
+                    </div>
+                </div>
+
+                <!-- Name and Promotion Below -->
+                <div class="promotion-info" style="margin-bottom: 40px; z-index: 5; position: relative;">
+                    <h2 class="highlight-name" style="font-size: 2.5rem; font-family: var(--font-heading); margin-bottom: 20px; display: inline-block;">Gokula Krishnan</h2>
+                    <br>
+                    <div class="badge-container animate-bounce-subtle" style="margin-top: 10px;">
+                        <span class="promoted-badge" style="font-size: 1.1rem; padding: 12px 30px;">
+                            <i class="fa-solid fa-trophy badge-trophy"></i>
+                            PROMOTED TO IT MANAGER
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Congratulations Message -->
+                <div class="congratulations-box">
+                    <h2 class="sub-headline text-gradient-silver">
+                        Congratulations on Your Well-Deserved Promotion!
+                    </h2>
+                    <p class="congrats-text">
+                        We are delighted to celebrate your achievement and wish you continued success in your new role as IT Manager at Karpagam Hospital.
+                    </p>
+                </div>
+
+                <!-- Interactive Congratulate Button -->
+                <div class="interactive-action">
+                    <button class="congratulate-btn" id="congratulate-btn">
+                        <span class="btn-shine"></span>
+                        <span class="btn-text">
+                            <i class="fa-solid fa-hands-clapping animate-clap"></i> Send Congratulations
+                        </span>
+                        <span class="btn-count" id="wish-counter">128</span>
+                    </button>
+                    <p class="btn-subtext">Click to shower Gokula with celebration effects!</p>
+                </div>
+            </div>
+        </main>
+
+        <!-- Values Section: Leadership, Innovation, Dedication, Excellence -->
+        <section class="values-section">
+            <h2 class="section-title">Core Pillars of Leadership</h2>
+            <div class="values-grid">
+                <!-- Leadership Card -->
+                <div class="value-card animate-scroll-reveal">
+                    <div class="value-icon-wrapper">
+                        <div class="value-icon-bg"></div>
+                        <i class="fa-solid fa-chess-king value-icon"></i>
+                    </div>
+                    <h3>Leadership</h3>
+                    <p>Inspiring team collaboration and driving technical excellence to support strategic healthcare goals.</p>
+                </div>
+
+                <!-- Innovation Card -->
+                <div class="value-card animate-scroll-reveal">
+                    <div class="value-icon-wrapper">
+                        <div class="value-icon-bg"></div>
+                        <i class="fa-solid fa-lightbulb value-icon"></i>
+                    </div>
+                    <h3>Innovation</h3>
+                    <p>Pioneering modern digital solutions and IT infrastructure optimization for superior hospital workflows.</p>
+                </div>
+
+                <!-- Dedication Card -->
+                <div class="value-card animate-scroll-reveal">
+                    <div class="value-icon-wrapper">
+                        <div class="value-icon-bg"></div>
+                        <i class="fa-solid fa-heart value-icon"></i>
+                    </div>
+                    <h3>Dedication</h3>
+                    <p>Exhibiting relentless commitment to reliability, system security, and 24/7 service uptime.</p>
+                </div>
+
+                <!-- Excellence Card -->
+                <div class="value-card animate-scroll-reveal">
+                    <div class="value-icon-wrapper">
+                        <div class="value-icon-bg"></div>
+                        <i class="fa-solid fa-crown value-icon"></i>
+                    </div>
+                    <h3>Excellence</h3>
+                    <p>Setting elite standards in operations, IT administration, and technical support services.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Scrolling Congratulatory Ticker -->
+    <div class="ticker-wrap">
+        <div class="ticker">
+            <div class="ticker-item"><i class="fa-solid fa-crown gold-color"></i> Congratulations Gokula Krishnan!</div>
+            <div class="ticker-item"><i class="fa-solid fa-star gold-color"></i> Best Wishes for Your New Journey!</div>
+            <div class="ticker-item"><i class="fa-solid fa-circle-check gold-color"></i> Your Hard Work Has Paid Off!</div>
+            <div class="ticker-item"><i class="fa-solid fa-heart-pulse gold-color"></i> Karpagam Hospital Celebrates Your Success!</div>
+            
+            <div class="ticker-item"><i class="fa-solid fa-crown gold-color"></i> Congratulations Gokula Krishnan!</div>
+            <div class="ticker-item"><i class="fa-solid fa-star gold-color"></i> Best Wishes for Your New Journey!</div>
+            <div class="ticker-item"><i class="fa-solid fa-circle-check gold-color"></i> Your Hard Work Has Paid Off!</div>
+            <div class="ticker-item"><i class="fa-solid fa-heart-pulse gold-color"></i> Karpagam Hospital Celebrates Your Success!</div>
+        </div>
+    </div>
+    <!-- Funny Video Section -->
+    <section class="video-section">
+        <h2 class="section-title text-gradient-silver" style="font-size: 1.8rem; margin-bottom: 20px;">A Special Celebration Dance!</h2>
+        <div class="video-container" style="display: flex; justify-content: center; margin-bottom: 40px; padding: 20px;">
+            <div style="border-radius: 20px; overflow: hidden; box-shadow: 0 15px 35px rgba(0,0,0,0.5), 0 0 30px rgba(0, 102, 255, 0.3); border: 2px solid rgba(255,255,255,0.1);">
+                <iframe width="720" height="405" src="https://www.youtube.com/embed/dQw4w9WgXcQ?autoplay=0" title="Funny Celebration Video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <span class="footer-karpagam">KARPAGAM</span> <span class="footer-hospital">HOSPITAL</span>
+            </div>
+            <p class="footer-copyright">&copy; 2026 Karpagam Hospital. All rights reserved. Celebrating our elite leaders.</p>
+        </div>
+    </footer>
+
+    <!-- JS Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
